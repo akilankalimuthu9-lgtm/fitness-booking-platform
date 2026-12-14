@@ -56,6 +56,36 @@ app.post('/api/bookings', (req, res) => {
   });
 });
 
+app.get('/api/classes', (req, res) => {
+  const classes = [
+    {
+      id: 1,
+      name: 'Yoga',
+      trainer: 'Priya',
+      price: 500
+    },
+    {
+      id: 2,
+      name: 'Strength Training',
+      trainer: 'Rahul',
+      price: 800
+    },
+    {
+      id: 3,
+      name: 'Zumba',
+      trainer: 'Anitha',
+      price: 600
+    },
+    {
+      id: 4,
+      name: 'Cardio Fitness',
+      trainer: 'Karthik',
+      price: 700
+    }
+  ];
+
+  res.json(classes);
+});
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
